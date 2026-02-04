@@ -1,5 +1,5 @@
 # Data Import Guide
-This guide explains how to import PvP statistics from a different World of Warcraft installation. This guide assumes you want to import from Classic Anniversary to TBC Anniversary.
+This guide explains how to import PvP statistics from a different World of Warcraft installation. This guide assumes you want to import from Classic Anniversary to TBC Anniversary. If the screenshots are too small, use right-click "Open in new Tab".
 
 ## Prerequisites
 Ensure all WoW clients are closed before editing any files.
