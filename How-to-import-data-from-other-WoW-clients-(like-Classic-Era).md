@@ -61,7 +61,7 @@ Save the changes to the TBC Anniversary file and close it.
 
 Close the Classic Era file **without** saving:
 
-<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/10_close_both_files_and_discard_the_changes_to_classic_lua_file.jpg" alt="Close Files" width="800">
+<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/10_close_both_files_and_discard_the_changes_to_classic_lua_file.jpg" alt="Close Files" width="900">
 
 ## Step 9: Launch Game
 Start TBC Anniversary.
