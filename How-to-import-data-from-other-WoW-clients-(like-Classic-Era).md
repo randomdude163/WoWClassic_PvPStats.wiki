@@ -7,27 +7,27 @@ Ensure all WoW clients are closed before editing any files.
 ## Step 1: Backup
 Before proceeding, locate your TBC Client's `SavedVariables` folder and create a backup of your `PvPStatsClassic.lua`. Open Battle.net launcher and click *Show in Explorer* for TBC Anniversary:
 
-<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/0_show_tbc_anniversary_in_explorer.jpg" alt="Source Installation" width="400">
+<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/0_show_tbc_anniversary_in_explorer.jpg" alt="Source Installation" width="500">
 
 Navigate to `WTF\Account\<your account>\SavedVariables` and create a backup of your `PvPStatsClassic.lua`file:
 
-<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/0_1_backup_pvp_stats_classic_lua.jpg" alt="Backup" width="400">
+<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/0_1_backup_pvp_stats_classic_lua.jpg" alt="Backup" width="500">
 
 Leave this explorer window open, you will need it later!
 
 ## Step 2: Locate Classic Era Installation folder
 Open Battle.net launcher and click *Show in Explorer* for Classic Era (Anniversary does not exist anymore because it was moved to TBC, but it's the same client):
 
-<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/1_show_classic_client_in_explorer.jpg" alt="Classic Client" width="400">
+<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/1_show_classic_client_in_explorer.jpg" alt="Classic Client" width="500">
 
 ## Step 3: Find the Classic Era `PvPStatsClassic.lua` file
 Navigate to `WTF\Account\<your account>\SavedVariables` and select the file `PvPStatsCLassic.lua`
 
-<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/3_find_PvPStatsClassic_lua_in_the_saved_variables_folder.jpg" alt="Find File" width="500">
+<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/3_find_PvPStatsClassic_lua_in_the_saved_variables_folder.jpg" alt="Find File" width="600">
 
 Open this file with a text editor (like Notepad).
 
-<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/4_open_with_notepad.jpg" alt="Open File" width="500">
+<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/4_open_with_notepad.jpg" alt="Open File" width="600">
 
 ## Step 4: Prepare Data for Import
 In the opened file, find the line that starts with `PSC_DB = {`.
@@ -35,38 +35,38 @@ In the opened file, find the line that starts with `PSC_DB = {`.
 
 *This is critical to ensures the addon recognizes this as data to be imported!*
 
-<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/5_add_IMPORT_to_PSC_DB.jpg" alt="Rename DB" width="400">
+<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/5_add_IMPORT_to_PSC_DB.jpg" alt="Rename DB" width="500">
 
 ## Step 5: Copy Data
 Select **everything** in the file (Ctrl+A) and copy it (Ctrl+C or right-click -> copy).
 
-<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/6_select_everything_and_copy.jpg" alt="Copy Data" width="500">
+<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/6_select_everything_and_copy.jpg" alt="Copy Data" width="600">
 
 Don't save the changes to this file!
 
 ## Step 6: Open TBC Anniversary `PvPStatsClassic.lua` file
 Go back to the TBC Anniversary `SavedVariables` folder (where you created the backup in Step 1) and open the file `PvPStatsClassic.lua` in Notepad:
 
-<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/7_open_tbc_pvp_stats_classic_lua_in_notepad.jpg" alt="Open Target" width="500">
+<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/7_open_tbc_pvp_stats_classic_lua_in_notepad.jpg" alt="Open Target" width="600">
 
 ## Step 7: Paste Import Data
 Paste the copied content at the very **beginning** of the file (before the existing `PSC_DB` block).
 
-<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/8_paste_copied_content_from_classic_lua_to_first_line_of_tbc_lua.jpg" alt="Paste Data" width="500">
+<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/8_paste_copied_content_from_classic_lua_to_first_line_of_tbc_lua.jpg" alt="Paste Data" width="600">
 
 ## Step 8: Save and Close
 Save the changes to the TBC Anniversary file and close it.
 
-<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/9_save_the_file_in_notepad.jpg" alt="Save File" width="500">
+<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/9_save_the_file_in_notepad.jpg" alt="Save File" width="600">
 
 Close the Classic Era file **without** saving:
 
-<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/10_close_both_files_and_discard_the_changes_to_classic_lua_file.jpg" alt="Close Files" width="600">
+<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/10_close_both_files_and_discard_the_changes_to_classic_lua_file.jpg" alt="Close Files" width="700">
 
 ## Step 9: Launch Game
 Start TBC Anniversary.
 
-<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/11_start_tbc_anniversary.jpg" alt="Start Game" width="400">
+<img src="https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/PvPStatsClassic/img/Screenshots/data_import/11_start_tbc_anniversary.jpg" alt="Start Game" width="500">
 
 ## Step 10: Confirm Import
 Log in to your character. After a short moment, you should see a popup window detecting the imported data.
