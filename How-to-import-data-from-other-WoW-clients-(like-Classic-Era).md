@@ -7,27 +7,27 @@ Ensure all WoW clients are closed before editing any files.
 ## Step 1: Backup
 Before proceeding, locate your TBC Client's `SavedVariables` folder and create a backup of your `PvPStatsClassic.lua`. Open Battle.net launcher and click *Show in Explorer* for TBC Anniversary:
 
-![Source Installation](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/0_show_tbc_anniversary_in_explorer.jpg)
+![Source Installation](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/0_show_tbc_anniversary_in_explorer.jpg?raw=true)
 
 Navigate to `WTF\Account\<your account>\SavedVariables` and create a backup of your `PvPStatsClassic.lua`file:
 
-![Backup](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/0_1_backup_pvp_stats_classic_lua.jpg)
+![Backup](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/0_1_backup_pvp_stats_classic_lua.jpg?raw=true)
 
 Leave this explorer window open, you will need it later!
 
 ## Step 2: Locate Classic Era Installation folder
 Open Battle.net launcher and click *Show in Explorer* for Classic Era (Anniversary does not exist anymore because it was moved to TBC, but it's the same client):
 
-![Classic Client](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/1_show_classic_client_in_explorer.jpg)
+![Classic Client](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/1_show_classic_client_in_explorer.jpg?raw=true)
 
 ## Step 3: Find the Classic Era `PvPStatsClassic.lua` file
 Navigate to `WTF\Account\<your account>\SavedVariables` and select the file `PvPStatsCLassic.lua`
 
-![Find File](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/3_find_PvPStatsClassic_lua_in_the_saved_variables_folder.jpg)
+![Find File](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/3_find_PvPStatsClassic_lua_in_the_saved_variables_folder.jpg?raw=true)
 
 Open this file with a text editor (like Notepad).
 
-![Open File](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/4_open_with_notepad.jpg)
+![Open File](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/4_open_with_notepad.jpg?raw=true)
 
 ## Step 4: Prepare Data for Import
 In the opened file, find the line that starts with `PSC_DB = {`.
@@ -35,44 +35,44 @@ In the opened file, find the line that starts with `PSC_DB = {`.
 
 *This is critical to ensures the addon recognizes this as data to be imported!*
 
-![Rename DB](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/5_add_IMPORT_to_PSC_DB.jpg)
+![Rename DB](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/5_add_IMPORT_to_PSC_DB.jpg?raw=true)
 
 ## Step 5: Copy Data
 Select **everything** in the file (Ctrl+A) and copy it (Ctrl+C or right-click -> copy).
 
-![Copy Data](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/6_select_everything_and_copy.jpg)
+![Copy Data](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/6_select_everything_and_copy.jpg?raw=true)
 
 Don't save the changes to this file!
 
 ## Step 6: Open TBC Anniversary `PvPStatsClassic.lua` file
 Go back to the TBC Anniversary `SavedVariables` folder (where you created the backup in Step 1) and open the file `PvPStatsClassic.lua` in Notepad:
 
-![Open Target](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/7_open_tbc_pvp_stats_classic_lua_in_notepad.jpg)
+![Open Target](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/7_open_tbc_pvp_stats_classic_lua_in_notepad.jpg?raw=true)
 
 ## Step 7: Paste Import Data
 Paste the copied content at the very **beginning** of the file (before the existing `PSC_DB` block).
 
-![Paste Data](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/8_paste_copied_content_from_classic_lua_to_first_line_of_tbc_lua.jpg)
+![Paste Data](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/8_paste_copied_content_from_classic_lua_to_first_line_of_tbc_lua.jpg?raw=true)
 
 ## Step 8: Save and Close
 Save the changes to the TBC Anniversary file and close it.
-![Save File](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/9_save_the_file_in_notepad.jpg)
+![Save File](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/9_save_the_file_in_notepad.jpg?raw=true)
 
 Close the Classic Era file **without** saving:
 
-![Close Files](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/10_close_both_files_and_discard_the_changes_to_classic_lua_file.jpg)
+![Close Files](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/10_close_both_files_and_discard_the_changes_to_classic_lua_file.jpg?raw=true)
 
 ## Step 9: Launch Game
 Start TBC Anniversary.
 
-![Start Game](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/11_start_tbc_anniversary.jpg)
+![Start Game](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/11_start_tbc_anniversary.jpg?raw=true)
 
 ## Step 10: Confirm Import
 Log in to your character. After a short moment, you should see a popup window detecting the imported data.
 Verify that the numbers (Kills and achievements) look plausible.
 Click **Yes** to merge the data.
 
-![Confirm Import](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/12_login_wait_for_the_popup_make_sure_the_data_is_plausible_and_click_yes.jpg)
+![Confirm Import](https://github.com/randomdude163/WoWClassic_PvPStats/blob/main/img/Screenshots/data_import/12_login_wait_for_the_popup_make_sure_the_data_is_plausible_and_click_yes.jpg?raw=true)
 
 
 ## Step 11: Verify merged data
